@@ -2,10 +2,11 @@
 
 I build practical cyber security and AI automation tools: the kind of checks and helpers that help stop invoice fraud, tighten email security, and automate repetitive triage work.
 
-The projects below are small, runnable, honestly labelled tools rather than slideware.
+The projects below are runnable, honestly labelled tools rather than slideware.
 
 ## Projects
 
+- [LLM Prompt Injection Lab](https://github.com/ravipatha/llm-prompt-injection-lab): a defensive testing lab for LLM applications with a labelled attack corpus, a mutation engine, an explainable detector, and a benchmark harness reporting precision, recall, F1 and per-mutation bypass rates.
 - [Email Security Checker](https://github.com/ravipatha/email-security-checker): checks a domain's SPF, DMARC, MX, and common DKIM selectors, with a plain English risk score and Markdown or JSON reports. Python standard library only.
 - [Invoice Fraud Email Analyser](https://github.com/ravipatha/invoice-fraud-email-analyser): explainable rule-based scoring of email files for bank detail change requests, lookalike domains, authentication failures, and other invoice fraud signals.
 - [Website Security Headers Checker](https://github.com/ravipatha/website-security-headers-checker): grades a website's security response headers and cookie flags, with plain English findings and a letter grade.
@@ -16,7 +17,7 @@ The projects below are small, runnable, honestly labelled tools rather than slid
 
 ## How I work
 
-- Small tools that run anywhere, with tests and honest limitations in the README.
+- Tools that run anywhere, with tests and honest limitations in the README.
 - Security advice a business owner can act on, explained in plain English.
 - AI where it is checkable: measured accuracy, cited sources, and a human still in the loop.
 
