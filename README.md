@@ -8,6 +8,8 @@ The projects below are small, runnable, honestly labelled tools rather than slid
 
 - [Email Security Checker](https://github.com/ravipatha/email-security-checker): checks a domain's SPF, DMARC, MX, and common DKIM selectors, with a plain English risk score and Markdown or JSON reports. Python standard library only.
 - [Invoice Fraud Email Analyser](https://github.com/ravipatha/invoice-fraud-email-analyser): explainable rule-based scoring of email files for bank detail change requests, lookalike domains, authentication failures, and other invoice fraud signals.
+- [Website Security Headers Checker](https://github.com/ravipatha/website-security-headers-checker): grades a website's security response headers and cookie flags, with plain English findings and a letter grade.
+- [Password Breach Checker](https://github.com/ravipatha/password-breach-checker): checks password strength locally and breach exposure through the Have I Been Pwned range API, sending only the first five characters of the hash.
 - [AI Support Ticket Triage](https://github.com/ravipatha/ai-support-ticket-triage): a Naive Bayes ticket classifier built from scratch, trained and evaluated on a synthetic labelled dataset with the measured accuracy reported in the README.
 - [Local RAG Notes Assistant](https://github.com/ravipatha/local-rag-notes-assistant): TF-IDF retrieval over local Markdown notes with extractive answers and source citations. No external APIs, so notes stay on the machine.
 - [Grocery Price Splitter](https://github.com/ravipatha/grocery-price-splitter): a household tool that compares Woolworths, Coles, and Amazon prices to split a grocery shop across stores where it actually saves money.
